@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+
+    <type name="Rasik\CustomerGraphQl\Model\Resolver\CustomerDetails">
+        <arguments>
+            <argument name="customerRepository" xsi:type="object">
+                Magento\Customer\Api\CustomerRepositoryInterface
+            </argument>
+        </arguments>
+    </type>
+
+</config>
+<!-- End of file: app/code/Rasik/etc/graphql/di.xml -->

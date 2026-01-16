@@ -1,0 +1,11 @@
+type Query {
+    customerDetails: CustomerDetails
+        @resolver(class: "Rasik\\CustomerGraphQl\\Model\\Resolver\\CustomerDetails")
+}
+
+type CustomerDetails {
+    id: Int
+    firstname: String
+    lastname: String
+    email: String
+}
